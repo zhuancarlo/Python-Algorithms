@@ -36,3 +36,8 @@ Run `deactivate` when finished.
 ## Upstream
 
 Forked from [raldi-look/Python-Algorithms](https://github.com/raldi-look/Python-Algorithms).
+
+
+## First occurrence search
+
+`first_occurrence(values, target)` returns the first matching index in a sorted sequence, or -1 if absent. For example, `first_occurrence([1, 2, 2, 3], 2)` returns `1`.
