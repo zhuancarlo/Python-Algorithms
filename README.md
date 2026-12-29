@@ -24,3 +24,15 @@ python -m unittest discover -s tests -v
 ## Scope
 
 Reference exercises are designed for practice and explanation, not optimized production libraries.
+
+## Activating the virtual environment
+
+After creating `.venv`, run `source .venv/bin/activate` on macOS or Linux.
+
+On Windows PowerShell, run `.venv\Scripts\Activate.ps1`.
+
+Run `deactivate` when finished.
+
+## Upstream
+
+Forked from [raldi-look/Python-Algorithms](https://github.com/raldi-look/Python-Algorithms).
