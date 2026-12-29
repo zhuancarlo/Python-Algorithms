@@ -30,3 +30,11 @@ class Tests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             f=Path(d)/"sample.txt";f.write_text("3\n4\n")
             self.assertEqual(sum_numbers(f),7)
+
+class TestFirstOccurrence(unittest.TestCase):
+    def test_duplicates_and_absence(self):
+        from algorithms.searching import first_occurrence
+        self.assertEqual(first_occurrence([1, 2, 2, 2, 3], 2), 1)
+        self.assertEqual(first_occurrence([], 2), -1)
+        self.assertEqual(first_occurrence([1, 2, 4], 3), -1)
+        self.assertEqual(first_occurrence([1, 2, 4], 4), 2)
